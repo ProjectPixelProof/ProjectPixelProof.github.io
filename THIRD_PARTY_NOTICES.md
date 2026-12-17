@@ -29,3 +29,7 @@ is preserved at `static/fonts/Inter-OFL.txt`. The font is hosted locally.
 ## Hugging Face logo
 
 `static/images/huggingface.svg` is the unmodified [Hugging Face logo](https://huggingface.co/front/assets/huggingface_logo-noborder.svg), used to identify links to datasets hosted on Hugging Face. The logo remains the property of Hugging Face.
+
+## ICLR logo
+
+`static/images/iclr-mark-dark.svg` is the [ICLR logo](https://iclr.cc/static/core/img/ICLR-logo.svg) cropped to the head mark, used to mark the paper as accepted to ICLR 2027. The logo remains the property of ICLR.
