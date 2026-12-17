@@ -63,9 +63,7 @@
     const badge = w.holdBack ? '<span class="anim-badge held">Held back</span>' : "";
     return `<li><a class="anim-card${playing ? " is-playing" : ""}" href="#world=${w.key}" data-key="${w.key}"${playing ? ' aria-current="true"' : ""}>
       <span class="anim-thumb"><img src="static/animations/${w.key}/thumb.webp" alt="" loading="lazy" decoding="async" width="180" height="${Math.round(180 * w.size[1] / w.size[0])}">${badge}${playing ? '<span class="anim-now">Now playing</span>' : ""}</span>
-      <span class="anim-card-body"><strong>${esc(w.headline)}</strong><small>${esc(w.title)}</small>
-      <span class="anim-meta">${esc(w.profileLabel)} · ${esc(w.generator)}</span>
-      <span class="anim-flow"><i class="s">${w.calls} drawing call${w.calls === 1 ? "" : "s"}</i><i class="p">${w.steps.length + 1} inverse step${w.steps.length ? "s" : ""}</i></span></span></a></li>`;
+      <span class="anim-card-body"><strong>${esc(w.headline)}</strong></span></a></li>`;
   }
   function renderGrid() {
     const n = filtered.length, last = Math.max(1, Math.ceil(n / PAGE_SIZE));
@@ -73,7 +71,7 @@
     const from = (currentPage - 1) * PAGE_SIZE, slice = filtered.slice(from, from + PAGE_SIZE);
     grid.innerHTML = slice.map(card).join("");
     empty.hidden = n > 0;
-    count.textContent = n ? `Showing ${from + 1}–${from + slice.length} of ${n} world${n === 1 ? "" : "s"}` : "No worlds";
+    count.textContent = n ? `${from + 1}–${from + slice.length} of ${n}` : "";
     if (last <= 1) { pages.innerHTML = ""; return; }
     const btn = (p, label, aria, dis) =>
       `<button type="button" data-page="${p}"${dis ? " disabled" : ""}${p === currentPage && !aria ? ' aria-current="page"' : ""} aria-label="${aria || "Page " + p}">${label}</button>`;

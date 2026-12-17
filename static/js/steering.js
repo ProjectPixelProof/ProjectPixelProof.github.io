@@ -13,6 +13,7 @@
     });
   });
   const grid = document.getElementById("probe-grid");
+  if (!grid) return;
   const mask = document.getElementById("probe-mask");
   for (let i = 0; i < 64; i++) {
     const button = document.createElement("button");

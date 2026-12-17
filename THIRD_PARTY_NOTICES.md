@@ -1,6 +1,6 @@
 # Template attribution
 
-The page structure and `static/css/nerfies.css` are adapted from the
+Parts of the page structure are adapted from the
 [Nerfies project website](https://github.com/nerfies/nerfies.github.io),
 by the Nerfies authors, under
 [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/).
@@ -12,10 +12,8 @@ Website-template adaptations are distributed under the same CC BY-SA 4.0 terms.
 The template was retrieved on September 19, 2026, at upstream revision
 `657409a62d59a93163872c0e4921cf651b987810`.
 
-`static/css/bulma.min.css` is the Bulma stylesheet distributed with that template
-(Jeremy Thomas; MIT license). See `static/css/BULMA-LICENSE.txt`.
-Google Fonts supplies Noto Sans and Google Sans as in the original template;
-system fonts are the offline fallback.
+The site's stylesheet (`static/css/pp.css`) is written for this project; the
+template's stylesheets, Bulma, and web fonts are no longer used.
 
 Research images, question texts, records, and source excerpts are supplied by the
 PixelProof project. This template notice does not assign a new license to those
