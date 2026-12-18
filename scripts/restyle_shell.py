@@ -21,7 +21,7 @@ KEEP_CSS = ("pp-anim.css", "animations.css")
 FOOTER = ('<footer><div class="wrap wide">PixelProof · '
           '<a href="THIRD_PARTY_NOTICES.md">Credits and asset notices</a></div></footer>')
 # Google Analytics 4 (stream: https://loganbolton.github.io/), added to every page except redirects
-GA_ID = "G-20MSJ79173"
+GA_ID = "G-HDS927N7T1"
 GA_TAG = f"""<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
 <script>

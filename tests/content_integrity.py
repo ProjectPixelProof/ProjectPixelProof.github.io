@@ -34,7 +34,7 @@ for p in ROOT.glob('*.html'):
     assert parsed.h1==1,p.name
     assert len(parsed.ids)==len(set(parsed.ids)),p.name
     assert "G-8KT0DEBR8Z" not in text,p.name
-    assert text.count("gtag('config', 'G-20MSJ79173')")==(0 if 'http-equiv="refresh"' in text else 1),p.name
+    assert text.count("gtag('config', 'G-HDS927N7T1')")==(0 if 'http-equiv="refresh"' in text else 1),p.name
     assert '{{' not in text,p.name
     for asset in parsed.assets:
         u=urlsplit(asset);file=ROOT/u.path
